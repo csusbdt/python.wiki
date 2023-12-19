@@ -1,6 +1,8 @@
 I'm running MacOS 11.7.10 (Big Sur), which already has Python 3 installed as well as Python 2.
+My MacBook is too old to install MacOS 12.x (Monterey).
 I went through the following installation steps to update Python3.
-This will most likely not work the same way on your system.
+
+Installation on your system will most likely be different.
 
 I created GitHub project [[https://github.com/csusbdt/python]] to journal my experience.
 
@@ -43,3 +45,5 @@ for an extensive discussion.
 * `Update Shell Profile.command` is a script that I'm not sure about.
 
 To run Python 3 and IDLE 3 from a terminal window, I use `python3` and `idle3`.
+The extra "3" in the name won't be needed on systems that only have Python 3 installed.
+
