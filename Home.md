@@ -40,9 +40,9 @@ for an extensive discussion.
 
 `Install Certificates.command` is used once just after installation to install root certificates for making secure connections over the Internet.
 
-`ReadMe.rtf`
+`ReadMe.rtf` contains text that appears during installation.
 
-`License.rtf`
+`License.rtf` contains the license.
 
 `Update Shell Profile.command` can be run once after installation to make useful changes to `.bash_profile`.
 
