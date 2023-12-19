@@ -26,3 +26,23 @@ I thought of the following exercises:
 * Write a hello program that uses Tcl/Tk.
 * Write a program that securely accesses a public API on the Internet.
 
+After installation, I examined the contents of `/Applications/Python 3.12`.
+
+`IDLE.app/` IDLE executable
+
+`Python Documentation.html` Local documentation
+
+`Icon?` Defines an icon for the folder.
+See [[Icon? file on OS X desktop](https://superuser.com/questions/298785/icon-file-on-os-x-desktop)](https://superuser.com/questions/298785/icon-file-on-os-x-desktop)
+
+`Python Launcher.app/`
+
+`Install Certificates.command`
+
+`ReadMe.rtf`
+
+`License.rtf`
+
+`Update Shell Profile.command`
+
+
