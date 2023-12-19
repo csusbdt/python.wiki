@@ -1,5 +1,6 @@
 I'm running MacOS 11.7.10 (Big Sur), which already has Python 3 installed as well as Python 2.
 I went through the following installation steps to update Python3.
+This will most likely not work the same way on your system.
 
 I created GitHub project [[https://github.com/csusbdt/python]] to journal my experience.
 
@@ -41,6 +42,4 @@ for an extensive discussion.
 * `License.rtf` contains the license.
 * `Update Shell Profile.command` is a script that I'm not sure about.
 
-Before installation, my system had Python 2 installed.  After installation, running `python` from the command line 
-
-
+To run Python 3 and IDLE 3 from a terminal window, I use `python3` and `idle3`.
