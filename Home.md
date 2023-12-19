@@ -16,12 +16,4 @@ And, by clicking on _Install Certificates_ at the end of the install, I will get
 
 Note: Launching IDLE may ask for permission to access files in the Documents folder, but I can still choose other locations when opening and saving files.
 
-Apple Silicon Mac support
-
-On Apple Silicon Macs, it is possible to run Python either with native ARM64 code or under Intel 64 emulation using Rosetta2. This option might be useful for testing or if binary wheels are not yet available with native ARM64 binaries.  To  easily force Python to run in emulation mode, invoke it from a command line shell with the python3-intel64 command instead of just python3.
-
-Other changes
-
-For other changes in this release, see the What's new section in the [Documentation Set](https://www.python.org/doc/) for this release and its Release Notes link at https://www.python.org/downloads/.
-
-
+See [Documentation Set](https://www.python.org/doc/).
