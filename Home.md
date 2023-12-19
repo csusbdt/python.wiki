@@ -1,8 +1,10 @@
-I'm running MacOS 11.7.10 (Big Sur).
+I'm running MacOS 11.7.10 (Big Sur), which already has Python 3 installed as well as Python 2.
+I went through the following installation steps to update Python3.
 
 I created GitHub project [[https://github.com/csusbdt/python]] to journal my experience.
 
 I downloaded Python 3.12.1 for the Mac from [https://www.python.org/](https://www.python.org/) and installed.
+This replaced the older version of Python3 that was already on my system.
 
 From the installation window, I noted that installation includes the following:
 
@@ -26,7 +28,7 @@ I thought of the following exercises:
 * Write a hello program that uses Tcl/Tk.
 * Write a program that securely accesses a public API on the Internet.
 
-After installation, I examined the contents of `/Applications/Python 3.12`.
+After installation, I examined the contents of `/Applications/Python 3.12`, which are as follows.
 
 * `IDLE.app/` is the IDLE executable.
 * `Python Documentation.html` is an alias to a local copy of the Python documentation.
@@ -37,6 +39,8 @@ for an extensive discussion.
 * `Install Certificates.command` is used once just after installation to install root certificates for making secure connections over the Internet.
 * `ReadMe.rtf` contains text that appears during installation.
 * `License.rtf` contains the license.
-* `Update Shell Profile.command` can be run once after installation to make useful changes to `.bash_profile`.
+* `Update Shell Profile.command` is a script that I'm not sure about.
+
+Before installation, my system had Python 2 installed.  After installation, running `python` from the command line 
 
 
