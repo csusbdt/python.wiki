@@ -28,25 +28,22 @@ I thought of the following exercises:
 
 After installation, I examined the contents of `/Applications/Python 3.12`.
 
-`IDLE.app/` 
+`IDLE.app/` is the IDLE executable.
 
-IDLE executable
+`Python Documentation.html` is an alias to `/Library/Frameworks/Python.framework/Versions/3.12/Resources/English.lproj/Documentation/index.html`,
+which is where the local documentation files are stored.
 
-`Python Documentation.html` 
+`Icon?` defines an icon for the folder.
+See [[Icon? file on OS X desktop](https://superuser.com/questions/298785/icon-file-on-os-x-desktop)](https://superuser.com/questions/298785/icon-file-on-os-x-desktop) for an extensive discussion.
 
-Local documentation
+`Python Launcher.app/` is the executable that runs Python in immediate mode with a command line interface.
 
-`Icon?` Defines an icon for the folder.
-See [[Icon? file on OS X desktop](https://superuser.com/questions/298785/icon-file-on-os-x-desktop)](https://superuser.com/questions/298785/icon-file-on-os-x-desktop)
-
-`Python Launcher.app/`
-
-`Install Certificates.command`
+`Install Certificates.command` is used once just after installation to install root certificates for making secure connections over the Internet.
 
 `ReadMe.rtf`
 
 `License.rtf`
 
-`Update Shell Profile.command`
+`Update Shell Profile.command` can be run once after installation to make useful changes to `.bash_profile`.
 
 
