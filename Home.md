@@ -28,9 +28,13 @@ I thought of the following exercises:
 
 After installation, I examined the contents of `/Applications/Python 3.12`.
 
-`IDLE.app/` IDLE executable
+`IDLE.app/` 
 
-`Python Documentation.html` Local documentation
+IDLE executable
+
+`Python Documentation.html` 
+
+Local documentation
 
 `Icon?` Defines an icon for the folder.
 See [[Icon? file on OS X desktop](https://superuser.com/questions/298785/icon-file-on-os-x-desktop)](https://superuser.com/questions/298785/icon-file-on-os-x-desktop)
