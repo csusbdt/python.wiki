@@ -7,10 +7,10 @@ I downloaded Python 3.12.1 for the Mac from [https://www.python.org/](https://ww
 From the installation window, I noted that installation includes the following:
 
 * A Python programming language interpreter
-* A __standard library__ that allows interaction with the operating system 
+* A _standard library_  
 * An _integrated development environment_ named __IDLE__
 * A program named __pip__ to download and install third-party packages from the [Python Package Index](https://pypi.org/)
-* A graphical user interface (GUI) system named [Tcl/Tk 8.6](https://www.tcl.tk/) to write programs with a user interface with standard features such as menus, buttons, text input boxes, etc.
+* A graphical user interface (GUI) system named [Tcl/Tk 8.6](https://www.tcl.tk/) to write programs with a user interface with menus, buttons, text input boxes, and similar features
 
 And, by clicking on _Install Certificates_ at the end of the install, I will get a bundle of default root certificates from the [certifi package](https://pypi.org/project/certifi/) that will enable programs I write to make secure connections over the Internet.
 
