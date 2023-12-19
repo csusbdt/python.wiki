@@ -16,4 +16,13 @@ And, by clicking on _Install Certificates_ at the end of the install, I will get
 
 Note: Launching IDLE may ask for permission to access files in the Documents folder, but I can still choose other locations when opening and saving files.
 
-See [Documentation Set](https://www.python.org/doc/).
+I thought of the following exercises:
+
+* Locate something ??? in the [Documentation Set](https://www.python.org/doc/).
+* Provide a line of code that uses the standard library.
+* Provide a line of code that does not use the standard library.
+* Use a simple text editor to write a hello program and run from a terminal window.
+* Use IDLE to write and run a hello program.
+* Write a hello program that uses Tcl/Tk.
+* Write a program that securely accesses a public API on the Internet.
+
